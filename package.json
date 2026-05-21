@@ -1,0 +1,9 @@
+{
+  "name": "taskline-todo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/write-env.js",
+    "start": "npx serve ."
+  }
+}
